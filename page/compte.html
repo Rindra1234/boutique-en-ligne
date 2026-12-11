@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>compte</title>
+     <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+ <header>
+   <button aria-label="Menu">☰</button>
+   <a href="../index.html">Rindra tech </a>
+
+    <nav>
+     <a href="../index.html">home</a>
+     <a href="../page/magasin.html">Magasins</a>
+     <a href="../page/panier.html">Panier</a>
+    
+    </nav>
+
+
+  </header>
+
+
+<main class="inscription">
+  <form class="formulaire" action="/inscription" method="post">
+    <h2>Créer un compte</h2>
+    <p class="sous-titre">Rejoignez-nous pour suivre vos commandes et profiter des offres.</p>
+
+    <div class="deux-colonnes">
+      <div class="champ">
+        <label for="prenom">Prénom</label>
+        <input type="text" id="prenom" name="prenom" required>
+      </div>
+      <div class="champ">
+        <label for="nom">Nom</label >
+        <input type="text" id="nom" name="nom" required>
+      </div>
+    </div>
+
+    <div class="champ">
+      <label for="email">Adresse e-mail</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="champ">
+      <label for="tel">Téléphone</label>
+      <input type="tel" id="tel" name="tel">
+    </div>
+
+    <div class="champ">
+      <label for="mdp">Mot de passe</label>
+      <input type="password" id="mdp" name="mdp" minlength="8" required>
+    </div>
+
+    <div class="champ">
+      <label for="mdp2">Confirmer le mot de passe</label>
+      <input type="password" id="mdp2" name="mdp2" minlength="8" required>
+    </div>
+
+    <label class="case">
+      <input type="checkbox" name="cgv" required>
+      J'accepte les <a href="/cgv">conditions générales de vente</a>
+    </label>
+
+    <label class="case">
+      <input type="checkbox" name="newsletter">
+      Je souhaite recevoir les promotions par e-mail
+    </label>
+
+    <button type="submit" class="bouton-form">S'inscrire</button>
+
+    <p class="deja">Déjà un compte ? <a href="conection.html">Se connecter</a></p>
+  </form>
+</main>
+
+    
+</body>
+</html>
